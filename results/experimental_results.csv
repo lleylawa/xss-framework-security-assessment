@@ -1,0 +1,13 @@
+framework,test_scenario,observed_result,security_mechanism
+React,Default text rendering,Displayed as text,Built-in escaping
+React,Raw HTML insertion,JavaScript executed,No sanitization
+React,Dynamic URL handling,URL blocked,Additional URL validation
+React,HTML sanitization,Attribute removed,DOMPurify
+Vue,Default text rendering,Displayed as text,Built-in escaping
+Vue,Raw HTML insertion,JavaScript executed,No sanitization
+Vue,Dynamic URL handling,URL blocked,Additional URL validation
+Vue,HTML sanitization,Attribute removed,DOMPurify
+Svelte,Default text rendering,Displayed as text,Built-in escaping
+Svelte,Raw HTML insertion,JavaScript executed,No sanitization
+Svelte,Dynamic URL handling,URL blocked,Additional URL validation
+Svelte,HTML sanitization,Attribute removed,DOMPurify
